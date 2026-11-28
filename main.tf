@@ -1,6 +1,6 @@
 # Correcao primeira issue
 resource "aws_flow_log" "example" {
-  log_destination      = "arn:aws:s3:::terraform-state-caio-clc16-318221007111-us-east-1-an"
+  log_destination      = "arn:aws:s3:::clc16-logs"
   log_destination_type = "s3"
   traffic_type         = "ALL"
   vpc_id               = aws_vpc.clc_vpc.id
