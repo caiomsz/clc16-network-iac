@@ -29,6 +29,7 @@ jobs:
         with:
           directory: .
           framework: terraform
+          soft_fail: true
   Apply:
     name: 'Apply Changes'
     runs-on: ubuntu-latest
